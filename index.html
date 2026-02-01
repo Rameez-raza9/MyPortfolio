@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rameez Raza | Product Manager Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <!-- Custom Cursor (desktop only) -->
+  <div class="cursor" id="cursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+  </div>
+  
+  <!-- Mouse spotlight effect -->
+  <div class="mouse-spotlight" id="mouseSpotlight"></div>
+  
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+  
+  <!-- Left side RR logo -->
+  <a href="#hero" class="side-logo" aria-label="Home">
+    <span class="side-logo-text">RR</span>
+    <span class="side-logo-line"></span>
+  </a>
+  
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">RR</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <!-- Profile photo - stable, no cursor effects (soul of portfolio) -->
+    <div class="hero-photo">
+      <img src="/profile.png" alt="Rameez Raza" />
+      <div class="hero-photo-ring"></div>
+    </div>
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+    </div>
+    <!-- Hero content - 3D cursor effect only on text -->
+    <div class="hero-content" id="heroContent">
+      <p class="hero-badge">Product Manager</p>
+      <h1 class="hero-title">
+        <span class="hero-name">Rameez Raza</span>
+        <span class="hero-tagline">Building products that users love</span>
+      </h1>
+      <p class="hero-desc">Aspiring Product Manager with strong problem-solving skills, data-driven mindset, and passion for innovation. Top performer in Product Management training with 93% score.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary magnetic-btn">View My Work</a>
+        <a href="#contact" class="btn btn-secondary magnetic-btn">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">9+</span><span class="stat-label">Projects</span></div>
+        <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Certifications</span></div>
+        <div class="stat"><span class="stat-num">93%</span><span class="stat-label">PM Training Score</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll to explore</span>
+      <div class="scroll-indicator"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="section-title"><span class="section-num">01</span> About Me</h2>
+      <div class="about-grid">
+        <div class="about-content">
+          <p class="about-lead">I'm a B.Tech Computer Science student with a clear focus on <strong>Product Management</strong>. My journey combines technical depth with strategic thinking—I build features in code and shape product vision.</p>
+          <p>From conducting market research for Metaverse in education to designing monetization strategies for WhatsApp, I've applied the full product lifecycle: ideation, validation, design, development, testing, and launch. I thrive at the intersection of user needs, business goals, and technical execution.</p>
+          <div class="about-highlights">
+            <div class="highlight tilt-card" data-tilt>
+              <span class="highlight-icon">🏆</span>
+              <span>Qualified for Product Management at IIT Patna</span>
+            </div>
+            <div class="highlight tilt-card" data-tilt>
+              <span class="highlight-icon">📸</span>
+              <span>2nd Prize in Photography, AI & ML Department</span>
+            </div>
+            <div class="highlight tilt-card" data-tilt>
+              <span class="highlight-icon">👥</span>
+              <span>Google Club & Hostel Club Coordinator</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card tilt-card" data-tilt>
+            <div class="about-card-inner">
+              <span class="about-card-label">Career Focus</span>
+              <h3>Product Management</h3>
+              <p>Building products through user research, data analytics, and cross-functional collaboration</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="section-accent"></div>
+    <div class="container">
+      <h2 class="section-title"><span class="section-num">02</span> Featured Projects</h2>
+      <p class="section-subtitle">Case studies demonstrating end-to-end product thinking</p>
+      
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-badge">Featured</div>
+          <h3>Amazon Music Acquisition & Engagement Strategy</h3>
+          <p class="project-meta">Sep–Oct 2025</p>
+          <p>Revamped Amazon Music's presence in India through a comprehensive go-to-market strategy, followed by an engagement strategy employing Product-Led Growth (PLG) principles and the Race Car framework to drive user adoption and retention.</p>
+          <div class="project-tags">
+            <span>GTM Strategy</span><span>PLG</span><span>Engagement</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-tilt>
+          <h3>End-to-End Product Development</h3>
+          <p class="project-meta">Oct 2025</p>
+          <p>Led the full development of a functional app prototype using the six phases of product management—ideation, validation, design, development, testing, and launch. Created comprehensive documentation at each phase.</p>
+          <div class="project-tags">
+            <span>Full Lifecycle</span><span>Documentation</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-tilt>
+          <h3>Metrics Dashboard for Social Media App</h3>
+          <p class="project-meta">Aug 2025</p>
+          <p>Created a comprehensive dashboard tracking North Star metric, retention funnels, and relevant charts to provide stakeholders with insights for optimizing app performance and user engagement.</p>
+          <div class="project-tags">
+            <span>Analytics</span><span>Dashboard</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-tilt>
+          <h3>WhatsApp Monetization Features</h3>
+          <p class="project-meta">Jul 2025</p>
+          <p>Introduced five monetization features—stickers marketplace, themes, business subscriptions, custom emojis, and WhatsApp Plus—balancing revenue with user satisfaction. Included launch checklist and success metrics.</p>
+          <div class="project-tags">
+            <span>Monetization</span><span>UX</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-tilt>
+          <h3>Metaverse in Education – Market Research</h3>
+          <p class="project-meta">Jun 2025</p>
+          <p>Conducted market size estimation, competitor analysis, quantitative surveys, and qualitative interviews. Developed detailed user personas and strategic recommendations for Metaverse integration in education.</p>
+          <div class="project-tags">
+            <span>Research</span><span>Personas</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-tilt>
+          <h3>LinkedIn Mentorship Feature</h3>
+          <p class="project-meta">Jun 2025</p>
+          <p>Enhanced LinkedIn with a mentorship feature using design thinking, LinkedIn Design System, and Figma for a seamless UX that fosters professional connections and growth.</p>
+          <div class="project-tags">
+            <span>Design Thinking</span><span>Figma</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="section certifications" id="certifications">
+    <div class="container">
+      <h2 class="section-title"><span class="section-num">03</span> Certifications & Training</h2>
+      <div class="certs-grid">
+        <div class="cert-card cert-highlight tilt-card" data-tilt>
+          <span class="cert-badge">Top Performer</span>
+          <h4>Product Management Training</h4>
+          <p class="cert-org">Internshala Trainings</p>
+          <p class="cert-desc">6-week certified training covering Product Vision, User Needs, Market Analysis, Product Development, Experimentation, Launch, Analytics. <strong>93% in final assessment.</strong></p>
+          <span class="cert-date">May 2025 – Jan 2026</span>
+        </div>
+        <div class="cert-card">
+          <h4>Product Marketing</h4>
+          <p class="cert-org">Internshala</p>
+          <span class="cert-date">Sep–Oct 2025</span>
+        </div>
+        <div class="cert-card tilt-card" data-tilt>
+          <h4>Product Analytics</h4>
+          <p class="cert-org">Internshala</p>
+          <span class="cert-date">Jul–Aug 2025</span>
+        </div>
+        <div class="cert-card">
+          <h4>Product Development Lifecycle</h4>
+          <p class="cert-org">Internshala</p>
+          <span class="cert-date">Jun–Jul 2025</span>
+        </div>
+        <div class="cert-card tilt-card" data-tilt>
+          <h4>EA Software Engineering</h4>
+          <p class="cert-org">Forage</p>
+          <span class="cert-date">May 2025</span>
+        </div>
+        <div class="cert-card tilt-card" data-tilt>
+          <h4>BCG Strategic & Experience Design</h4>
+          <p class="cert-org">Forage</p>
+          <span class="cert-date">Mar 2025</span>
+        </div>
+        <div class="cert-card">
+          <h4>British Airways Data Science</h4>
+          <p class="cert-org">Forage</p>
+          <span class="cert-date">Apr–May 2025</span>
+        </div>
+        <div class="cert-card tilt-card" data-tilt>
+          <h4>CBRE Project Management</h4>
+          <p class="cert-org">Forage</p>
+          <span class="cert-date">Apr 2025</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <h2 class="section-title"><span class="section-num">04</span> Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h4>Product</h4>
+          <ul>
+            <li>Product Strategy & Vision</li>
+            <li>User Research & Personas</li>
+            <li>Market Analysis</li>
+            <li>Product Analytics</li>
+            <li>Go-to-Market</li>
+          </ul>
+        </div>
+        <div class="skill-category tilt-card" data-tilt>
+          <h4>Technical</h4>
+          <ul>
+            <li>Python • Java • C#</li>
+            <li>HTML5 • CSS3 • JavaScript</li>
+            <li>SQL • Power BI • Excel</li>
+            <li>NumPy • Pandas • Matplotlib</li>
+            <li>Machine Learning • scikit-learn</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h4>Tools & Methods</h4>
+          <ul>
+            <li>Figma • Design Thinking</li>
+            <li>Data Analytics</li>
+            <li>Generative AI • ChatGPT</li>
+            <li>Data Structures</li>
+            <li>Problem Solving</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section education" id="education">
+    <div class="container">
+      <h2 class="section-title"><span class="section-num">05</span> Education</h2>
+      <div class="edu-timeline">
+        <div class="edu-item">
+          <div class="edu-year">2023 – 2027</div>
+          <div class="edu-content">
+            <h3>B.Tech, Computer Science & Engineering</h3>
+            <p class="edu-school">Sri Vasavi Engineering College</p>
+            <p class="edu-grade">CGPA: 8.00/10</p>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-year">2023</div>
+          <div class="edu-content">
+            <h3>Senior Secondary (XII)</h3>
+            <p class="edu-school">Sri Aditya Jr College</p>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-year">2021</div>
+          <div class="edu-content">
+            <h3>Secondary (X)</h3>
+            <p class="edu-school">Sri Aditya High School</p>
+            <p class="edu-grade">95.50%</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="contact-bg-pattern"></div>
+    <div class="container">
+      <h2 class="section-title"><span class="section-num">06</span> Let's Connect</h2>
+      <p class="contact-lead">Open to Product Management roles and collaborations</p>
+      <div class="contact-grid">
+        <a href="mailto:dynamicrameez0786@gmail.com" class="contact-card">
+          <span class="contact-icon">✉️</span>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">dynamicrameez0786@gmail.com</span>
+        </a>
+        <a href="tel:+919346951773" class="contact-card tilt-card" data-tilt>
+          <span class="contact-icon">📱</span>
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">+91 9346951773</span>
+        </a>
+        <div class="contact-card tilt-card" data-tilt>
+          <span class="contact-icon">📍</span>
+          <span class="contact-label">Location</span>
+          <span class="contact-value">Akividu, India</span>
+        </div>
+      </div>
+      <div class="contact-cta">
+        <a href="mailto:dynamicrameez0786@gmail.com" class="btn btn-primary btn-lg magnetic-btn">Send Message</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Rameez Raza. Built with passion for Product Management.</p>
+    </div>
+  </footer>
+
+  <script src="/src/main.js"></script>
+</body>
+</html>
